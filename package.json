@@ -1,0 +1,17 @@
+{
+  "name": "postgres-query-agent",
+  "version": "1.0.0",
+  "description": "A single-agent loop that answers natural-language questions about a Postgres database using read-only SQL tools.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node agent.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.60.0",
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.0"
+  }
+}
